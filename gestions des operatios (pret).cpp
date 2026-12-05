@@ -333,11 +333,5 @@ int main() {
 
     menu(&teteOperation);
 
-    while (teteOperation != NULL) {
-        NoeudOperation *temp = teteOperation;
-        teteOperation = teteOperation->suivant;
-        free(temp);
-    }
-
     return 0;
 }
