@@ -30,5 +30,5 @@ Le projet est organisé en plusieurs fichiers C, chacun correspondant à un modu
 
 Pour exécuter l'application :
 
-1. Ouvrir le fichier **programme principale.cpp** avec Dev-C++.
-2. Compiler et exécuter le programme avec **Execute → Compile & Run**.
+1. Ouvrir le fichier **ProjetFinal.cpp** avec Dev-C++ (ou Vscode).
+2. Compiler et exécuter le programme avec **Execute → Compile & Run**(ou compiler avec gcc et l'exécuter en cas de Vscode).
