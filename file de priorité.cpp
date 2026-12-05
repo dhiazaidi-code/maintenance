@@ -6,10 +6,10 @@
 typedef struct {
     int id;
     int id_equipement;
-    char date_demande[11]; // JJ/MM/AAAA + '\0'
-    char type[15];         // Preventive ou corrective
-    char statut[20];       // En attente, Acceptee, Refusee
-    char priorite[20];     // Haute, Moyenne, Basse
+    char date_demande[11]; 
+    char type[15];        
+    char statut[20];       
+    char priorite[20];     
 } Demande;
 
 typedef struct NoeudDemande {
