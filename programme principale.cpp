@@ -388,7 +388,7 @@ void gestionequipement(noeud **tete) {
                 sauvegarder_equipements_texte(*tete, FICHIER_EQUIPEMENT);
                 break;
             case 0:
-                printf("\n\tRetour au menu principal...\n");////////ajout fonction menu
+                printf("\n\tRetour au menu principal...\n");
                 break;
         }
     } while (a != 0);
@@ -996,7 +996,7 @@ NoeudOperation* chargerOperationsTexte(NoeudOperation *tete, const char *nomFich
 }
 
 
-void sauvegarder(FILE *fichier, NoeudOperation *tete) { //doit etre met en ajouter operation pour enregisteer tous mem les qui vont etre supprimés
+void sauvegarder(FILE *fichier, NoeudOperation *tete) { 
     if (fichier == NULL) {
         printf("Erreur : fichier invalide.\n");
         return;
