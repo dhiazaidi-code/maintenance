@@ -285,7 +285,6 @@ int main(void) {
     Noeud *noeud = NULL;
     const char *fichier_preventif = "maintenance_preventive.txt";
 
-    // Chargement avant d'entrer dans le menu du module (a placer dans votre menu principal)
     charger(&noeud, fichier_preventif);
     menuGestionPreventive(&noeud);
 
