@@ -18,6 +18,7 @@ Chaque module dispose de ses propres fonctionnalités et permet à l'utilisateur
 
 Le projet est organisé en plusieurs fichiers C, chacun correspondant à un module spécifique de l'application.
 
+- **ProjetFinal.cpp:** Fichier principal contenant le menu général et touts les modules.
 - **file de priorité.cpp :** Gestion de la file des interventions selon les priorités.
 - **gestion des demandes (pret).cpp :** Gestion des demandes de maintenance.
 - **gestion des equipements (pret).cpp :** Gestion des équipements.
@@ -25,7 +26,6 @@ Le projet est organisé en plusieurs fichiers C, chacun correspondant à un modu
 - **gestion preventives des equipement 2.cpp :** Gestion préventive des équipements.
 - **gestions des operatios (pret).cpp :** Gestion des opérations de maintenance.
 - **historique et propabilité.cpp :** Gestion de l'historique et des statistiques.
-- ** ProjetFinal.cpp:** Fichier principal contenant le menu général et touts les modules.
 ## Exécution du programme
 
 Pour exécuter l'application :
