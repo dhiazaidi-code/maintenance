@@ -25,7 +25,7 @@ Le projet est organisé en plusieurs fichiers C, chacun correspondant à un modu
 - **gestion preventives des equipement 2.cpp :** Gestion préventive des équipements.
 - **gestions des operatios (pret).cpp :** Gestion des opérations de maintenance.
 - **historique et propabilité.cpp :** Gestion de l'historique et des statistiques.
-- **programme principale.cpp :** Fichier principal contenant le menu général et touts les modules.
+- ** ProjetFinal.cpp:** Fichier principal contenant le menu général et touts les modules.
 ## Exécution du programme
 
 Pour exécuter l'application :
